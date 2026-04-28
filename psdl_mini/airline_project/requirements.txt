@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+mysql-connector-python
+bcrypt
+python-dotenv
+matplotlib
+seaborn
+reportlab
+requests
+
